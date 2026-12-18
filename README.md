@@ -12,10 +12,7 @@ My interest in cybersecurity grew out of a concern for my own privacy. I study h
 
 ## Selected projects
 
-<p align="center">
-<a href="https://github.com/guihn/ArchLinux-Installation"><img src="assets/arch-linux.svg" width="430" alt="Arch Linux with Hyprland — From installation to my first graphical session, I explain which choices depend on hardware and which reflect my preferences."></a>
-<a href="https://github.com/guihn/Academic-Projects"><img src="assets/academic-projects.svg" width="430" alt="Academic projects — Java exercises and other Computer Science coursework, organized by semester and subject."></a>
-</p>
+Coming soon...
 
 ## Skills and studies
 

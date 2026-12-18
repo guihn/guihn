@@ -12,10 +12,7 @@ Meu interesse por segurança cibernética nasceu da preocupação com a minha pr
 
 ## Projetos em destaque
 
-<p align="center">
-<a href="https://github.com/guihn/ArchLinux-Installation/blob/main/LEIAME.md"><img src="assets/arch-linux-português.svg" width="430" alt="Arch Linux com Hyprland — Da instalação à primeira sessão gráfica, explico quais escolhas dependem do hardware e quais refletem minhas preferências."></a>
-<a href="https://github.com/guihn/Academic-Projects/blob/main/LEIAME.md"><img src="assets/academic-projects-português.svg" width="430" alt="Projetos acadêmicos — Exercícios de Java e outros trabalhos de Ciência da Computação, organizados por semestre e disciplina."></a>
-</p>
+Em breve...
 
 ## Conhecimentos e estudos
 
