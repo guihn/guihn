@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44">
+<title>Python</title>
+<style>svg{color:#333}@media(prefers-color-scheme:dark){svg{color:#ddd}}</style>
+<g stroke="currentColor" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M23 13h-9V9q0-5 9-5t9 5v9q0 4-5 4h-9q-6 0-6 6v3H9q-5 0-5-9t5-9h5"/><path d="M21 31h9v4q0 5-9 5t-9-5v-4m9-9h5q6 0 6-6v-3h3q5 0 5 9t-5 9h-5"/><g fill="currentColor" stroke="none"><circle cx="19" cy="8.5" r="1.6"/><circle cx="25" cy="35.5" r="1.6"/></g></g>
+</svg>
